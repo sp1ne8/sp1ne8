@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">sp1ne — Ideas into form. Built for the web.</title>
+  <desc id="desc">Frontend and product development portfolio banner for sp1ne (sp1ne.tech).</desc>
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="48%" r="46%">
+      <stop offset="0%" stop-color="#3f6a52" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#3f6a52" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#f6f7f6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#0f1011" fill-opacity="0.12"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; }
+      .fg { fill: #0f1011; }
+      .accent { fill: #355e47; }
+      .muted { fill: #575d62; }
+      .dim { fill: #7c8389; }
+      .hairline { stroke: #dadfdd; stroke-width: 1; }
+      .link-line { stroke: #c3ccc7; stroke-width: 1.2; fill: none; }
+      .signal-line { stroke: #355e47; stroke-width: 1.35; fill: none; stroke-dasharray: 6 10; }
+      @media (prefers-reduced-motion: no-preference) {
+        .pulse { animation: pulse 2.8s ease-in-out infinite; }
+        .pulse-alt { animation: pulse 2.8s ease-in-out 1.4s infinite; }
+        .signal-line { animation: flow 9s linear infinite; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      @keyframes flow {
+        from { stroke-dashoffset: 96; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Surface -->
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="12" fill="#f6f7f6" stroke="#d5dbd8"/>
+  <rect x="1" y="1" width="1198" height="398" rx="11.5" fill="url(#glow)"/>
+
+  <!-- Topology dot field in right panel -->
+  <rect x="821" y="65" width="378" height="274" fill="url(#dots)"/>
+
+  <!-- Architectural grid hairlines -->
+  <line class="hairline" x1="1" y1="64" x2="1199" y2="64"/>
+  <line class="hairline" x1="1" y1="340" x2="1199" y2="340"/>
+  <line class="hairline" x1="820" y1="1" x2="820" y2="399"/>
+
+  <!-- Top bar -->
+  <g transform="translate(44 16) scale(0.84)" fill="#0f1011">
+    <path d="m10 4 16 5-6 6L4 10Zm6 10 16 5-6 6-16-5Zm-6 10 16 5-6 6-16-5Z"/>
+  </g>
+  <text x="80" y="39" class="sans fg" font-size="20" font-weight="600" letter-spacing="-0.8">sp1ne</text>
+  <text x="152" y="37" class="mono dim">/  DEVELOPER PORTFOLIO</text>
+
+  <circle cx="850" cy="33" r="3.5" fill="#355e47" class="pulse"/>
+  <text x="865" y="37" class="mono accent">SP1NE.TECH  ·  OPEN FOR PROJECTS</text>
+
+  <!-- Left Hero Headline -->
+  <text x="44" y="110" class="mono muted">01  /  FRONTEND &amp; INTERFACES</text>
+
+  <text x="44" y="190" class="sans fg" font-size="62" font-weight="700" letter-spacing="-2.2">IDEAS INTO FORM.</text>
+  <text x="92" y="258" class="sans accent" font-size="62" font-weight="700" letter-spacing="-2.2">BUILT FOR THE WEB.</text>
+
+  <text x="44" y="306" class="sans muted" font-size="15.5" font-weight="400" letter-spacing="-0.1">Frontend with attention to detail — turning ideas into living interfaces and independent software.</text>
+
+  <!-- Right Panel: Network / System Topology Schematic -->
+  <text x="848" y="110" class="mono muted">FIG. 01  —  SYSTEM TOPOLOGY</text>
+
+  <!-- Connection paths -->
+  <path class="link-line" d="M876 176 L968 152 L1068 184 L1138 156"/>
+  <path class="link-line" d="M876 176 L952 232 L1068 184"/>
+  <path class="link-line" d="M952 232 L1046 254 L1138 222 L1068 184"/>
+  <path class="link-line" d="M876 248 L952 232"/>
+  <path class="signal-line" d="M876 176 L968 152 L1068 184 L1138 222"/>
+
+  <!-- Nodes -->
+  <g>
+    <circle cx="876" cy="176" r="7" fill="#f6f7f6" stroke="#355e47" stroke-width="1.5"/>
+    <circle cx="876" cy="176" r="2.5" fill="#355e47"/>
+    <text x="866" y="162" class="mono muted" font-size="9.5">UI</text>
+
+    <circle cx="968" cy="152" r="4.5" fill="#f6f7f6" stroke="#0f1011" stroke-width="1.4"/>
+    <text x="955" y="139" class="mono dim" font-size="9.5">VUE</text>
+
+    <circle cx="952" cy="232" r="5" fill="#f6f7f6" stroke="#575d62" stroke-width="1.3"/>
+    <text x="936" y="251" class="mono dim" font-size="9.5">API</text>
+
+    <circle cx="876" cy="248" r="3.5" fill="#7c8389"/>
+
+    <circle cx="1068" cy="184" r="8" fill="#f6f7f6" stroke="#355e47" stroke-width="1.5"/>
+    <circle cx="1068" cy="184" r="3" fill="#355e47" class="pulse-alt"/>
+    <text x="1050" y="168" class="mono accent" font-size="9.5">CORE</text>
+
+    <circle cx="1046" cy="254" r="4" fill="#f6f7f6" stroke="#575d62" stroke-width="1.3"/>
+    <text x="1032" y="272" class="mono dim" font-size="9.5">RUST</text>
+
+    <circle cx="1138" cy="156" r="4" fill="#0f1011"/>
+    <circle cx="1138" cy="222" r="5.5" fill="#f6f7f6" stroke="#355e47" stroke-width="1.4"/>
+    <circle cx="1138" cy="222" r="2" fill="#355e47"/>
+  </g>
+
+  <text x="848" y="306" class="mono dim">VUE.JS  ·  JAVASCRIPT  ·  NODE  ·  RUST</text>
+
+  <!-- Bottom bar -->
+  <text x="44" y="374" class="mono muted">WEBSITE  —  <tspan class="fg">HTTPS://SP1NE.TECH</tspan></text>
+  <text x="848" y="374" class="mono muted">CONTACT  —  <tspan class="accent">T.ME/SP1NE8</tspan></text>
+</svg>
